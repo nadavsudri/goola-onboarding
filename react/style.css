@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f7f8f7;
+  color: #26332d;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  width: min(100% - 32px, 900px);
+  margin: 40px auto;
+  display: grid;
+  gap: 18px;
+}
+
+.heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.table {
+  overflow-x: auto;
+  border: 1px solid #e3e7e5;
+  box-shadow: none !important;
+}
+
+.table .MuiTableCell-head {
+  background: #eef2ef;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .page {
+    margin: 24px auto;
+    gap: 14px;
+  }
+
+  .heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
